@@ -13,7 +13,7 @@ from selenium.webdriver.support import expected_conditions as EC
 
 fake = Faker()
 
-REFERRAL_LINK = "https://zentrawallet.xyz/auth/sign-up?ref=ZENTRA_f678934c"
+REFERRAL_LINK = "https://zentrawallet.xyz/auth/sign-up?ref=ZENTRA_10eb88cf"
 EMAIL_PROVIDERS = ["gmail.com", "yahoo.com", "hotmail.com", "outlook.com"]
 
 account_count = 0
